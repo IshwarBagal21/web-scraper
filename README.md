@@ -26,3 +26,5 @@ This is a simple Python web scraping project that extracts latest news headlines
 Install required libraries:
 ```bash
 pip install requests beautifulsoup4
+
+Intern id : CITS3784
