@@ -1,0 +1,7 @@
+NEWS SCRAPED AT: 2026-06-09 03:22:39
+
+1. Surveillance Is Not Safety: A statement on the UK's latest threat to privacy [pdf] (signal.org)
+2. Apple reveals new AI architecture built around Google Gemini models (macrumors.com)
+3. Siri AI (apple.com)
+4. MiMo-v2.5-Pro-UltraSpeed: 1T model with 1000 tokens per second (xiaomi.com)
+5. Show HN: Performative-UI – A react component library of design tropes (vorpus.github.io)
